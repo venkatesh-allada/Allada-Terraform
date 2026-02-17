@@ -12,7 +12,7 @@ variable "instance_type" {
 
 variable "key_name" {
   description = "The name of the SSH key pair to use for the instance"
-  default     = "hyd-sshkeys-win"
+  default     = "aifitmeal-sshkeys-hyd"
 }
 variable "environment" {
   description = "Environment for the resources (e.g., dev, staging, prod)"

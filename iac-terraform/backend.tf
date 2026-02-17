@@ -1,7 +1,7 @@
 terraform {
   backend "s3" {
-    bucket = "aifinops-dev"
-    key    = "mom-terraform.tfstate"
+    bucket = "terraform-bucket-allada"
+    key    = "allada-terraform.tfstate"
     region = "ap-south-2"
   }
 }
